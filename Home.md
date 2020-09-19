@@ -1,0 +1,16 @@
+Welcome to the real_estate_sd_web_scraper wiki!
+# parcel info 
+https://assr.parcelquest.com/Home
+
+https://sdgis.sandag.org
+
+# Survey info:
+
+https://srs.sandiegocounty.gov/#/s?a=c&q=*
+
+# Fire Department
+
+## Turn around info
+https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/CFA-Emergency-Turnaround-Residential.pdf
+
+
