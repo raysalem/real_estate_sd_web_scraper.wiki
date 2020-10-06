@@ -10,6 +10,9 @@ https://zoningpoint.com/california/san-diego-county/la-mesa/
 
 https://srs.sandiegocounty.gov/#/s?a=c&q=*
 
+## look up tables
+https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf
+
 # Fire Department
 
 ## Turn around info
