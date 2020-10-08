@@ -13,6 +13,13 @@ https://srs.sandiegocounty.gov/#/s?a=c&q=*
 ## look up tables
 https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf
 
+# ADU
+
+## San Diego
+rules and useful zoning tool to create a report
+
+https://www.sandiegocounty.gov/content/sdc/pds/bldg/adu.html.html
+
 # Fire Department
 
 ## Turn around info
