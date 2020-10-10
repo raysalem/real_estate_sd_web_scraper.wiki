@@ -25,6 +25,9 @@ https://www.sandiegocounty.gov/content/sdc/pds/bldg/adu.html.html
 ## Turn around info
 https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/CFA-Emergency-Turnaround-Residential.pdf
 
+# section 8 home rates
+
+https://www.huduser.gov/portal/datasets/fmr/fmrs/FY2020_code/select_Geography.odn
 
 #County rules 
 
