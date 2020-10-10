@@ -26,3 +26,8 @@ https://www.sandiegocounty.gov/content/sdc/pds/bldg/adu.html.html
 https://www.sandiegocounty.gov/content/dam/sdc/sdcfa/documents/prevention/CFA-Emergency-Turnaround-Residential.pdf
 
 
+#County rules 
+
+## National City
+
+https://www.nationalcityca.gov/Home/ShowDocument?id=5230
