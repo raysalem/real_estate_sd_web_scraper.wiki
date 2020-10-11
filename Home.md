@@ -8,7 +8,7 @@ https://sdgis.sandag.org
 https://zoningpoint.com/california/san-diego-county/la-mesa/
 # Survey info:
 
-https://srs.sandiegocounty.gov/#/s?a=c&q=*
+https://srs.sandiegocounty.gov/#/s?a=a&l=apn
 
 ## look up tables
 https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf
