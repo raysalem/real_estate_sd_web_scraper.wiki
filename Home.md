@@ -3,6 +3,9 @@ Welcome to the real_estate_sd_web_scraper wiki!
 https://assr.parcelquest.com/Home
 
 https://sdgis.sandag.org
+# private road 
+
+https://gis-portal.sandiegocounty.gov/arcgis/home/webmap/viewer.html?webmap=d155427603a149c18cd513ccbced47da
 
 # zoning map
 https://zoningpoint.com/california/san-diego-county/la-mesa/
