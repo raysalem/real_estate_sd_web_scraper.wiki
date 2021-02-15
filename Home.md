@@ -2,11 +2,27 @@ Welcome to the real_estate_sd_web_scraper wiki!
 # parcel info 
 
 [Parcel Quest](https://assr.parcelquest.com/Home)
+
 [Survey Info](https://srs.sandiegocounty.gov/)
+
 [San dag](https://sdgis.sandag.org)
 
+[GIS Map](https://gis-portal.sandiegocounty.gov/arcgis/home/webmap/viewer.html)
+
+[scoutred](https://scoutred.com/maps)
+
+[PLANNING & DEVELOPMENT SERVICES - Project Summary](https://publicservices.sandiegocounty.gov/CitizenAccess/Report/ReportParameter.aspx?module=LUEG-PDS&reportID=2844&reportType=LINK_REPORT_LIST)
+
+## notes 
+
+san dag and county data are not matching
+
+[for project summary](https://www.sandiegocounty.gov/pds/zoning/formfields/PDS-318.pdf)
+
 ## fee based
+
 [ArcGIS](https://www.esri.com/en-us/home)
+
 [ArcGIS-map](https://www.arcgis.com/home/webmap/viewer.html?webmap=f1b69ba9d3dd4940b8d1efcc9dac2ac4)
 
 # private road 
@@ -17,8 +33,11 @@ https://zoningpoint.com/california/san-diego-county/la-mesa/
 
 
 ## look up tables
+
 [ZONING ORDINANCE SUMMARY](https://www.sandiegocounty.gov/content/dam/sdc/pds/zoning/formfields/PDS-444.pdf)
+
 [Section 2000](https://www.sandiegocounty.gov/content/dam/sdc/pds/zoning/z2000.pdf)
+
 [SDSD from year 2007](https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf)
 
 # other useful sites
