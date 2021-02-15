@@ -1,20 +1,30 @@
 Welcome to the real_estate_sd_web_scraper wiki!
 # parcel info 
-https://assr.parcelquest.com/Home
 
-https://sdgis.sandag.org
+[Parcel Quest](https://assr.parcelquest.com/Home)
+[Survey Info](https://srs.sandiegocounty.gov/)
+[San dag](https://sdgis.sandag.org)
+
+## fee based
+[ArcGIS](https://www.esri.com/en-us/home)
+[ArcGIS-map](https://www.arcgis.com/home/webmap/viewer.html?webmap=f1b69ba9d3dd4940b8d1efcc9dac2ac4)
+
 # private road 
-
 https://gis-portal.sandiegocounty.gov/arcgis/home/webmap/viewer.html?webmap=d155427603a149c18cd513ccbced47da
 
 # zoning map
 https://zoningpoint.com/california/san-diego-county/la-mesa/
-# Survey info:
 
-https://srs.sandiegocounty.gov/#/s?a=a&l=apn
 
 ## look up tables
-https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf
+[ZONING ORDINANCE SUMMARY](https://www.sandiegocounty.gov/content/dam/sdc/pds/zoning/formfields/PDS-444.pdf)
+[Section 2000](https://www.sandiegocounty.gov/content/dam/sdc/pds/zoning/z2000.pdf)
+[SDSD from year 2007](https://map.sdsu.edu/group2007Spring/group4/metadata/Parcels_South.pdf)
+
+# other useful sites
+[SDGIS](sdgis-sandag.opendata.arcgis.com) - provides alot of detailed info for the property but is lacking owner info
+
+[county recorder](https://arcc-acclaim.sdcounty.ca.gov)
 
 # ADU
 
