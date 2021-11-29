@@ -11,6 +11,8 @@ Welcome to the real_estate_sd_web_scraper wiki!
 
 [scoutred](https://scoutred.com/maps)
 
+[permit records](https://opendsd.sandiego.gov/web/approvals/)
+
 [PLANNING & DEVELOPMENT SERVICES - Project Summary](https://publicservices.sandiegocounty.gov/CitizenAccess/Report/ReportParameter.aspx?module=LUEG-PDS&reportID=2844&reportType=LINK_REPORT_LIST)
 
 Multi-Habitat Planning Area
