@@ -11,6 +11,8 @@ Welcome to the real_estate_sd_web_scraper wiki!
 
 [scoutred](https://scoutred.com/maps)
 
+[complete community](https://www.arcgis.com/apps/webappviewer/index.html?id=4c193cf8349b42518db0660c9484bd24)
+
 [permit records](https://opendsd.sandiego.gov/web/approvals/)
 
 [PLANNING & DEVELOPMENT SERVICES - Project Summary](https://publicservices.sandiegocounty.gov/CitizenAccess/Report/ReportParameter.aspx?module=LUEG-PDS&reportID=2844&reportType=LINK_REPORT_LIST)
@@ -38,6 +40,13 @@ https://gis-portal.sandiegocounty.gov/arcgis/home/webmap/viewer.html?webmap=d155
 
 # zoning map
 https://zoningpoint.com/california/san-diego-county/la-mesa/
+
+# Fault maps
+national map 
+![image](https://user-images.githubusercontent.com/30081093/156965119-e33a315f-c818-486d-bacd-f6e5b61f682f.png)
+
+city map 
+![image](https://user-images.githubusercontent.com/30081093/156965104-78db2fe1-a55a-4403-a7ec-12d5250eed81.png)
 
 
 ## look up tables
