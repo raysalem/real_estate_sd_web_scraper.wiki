@@ -43,9 +43,9 @@ https://zoningpoint.com/california/san-diego-county/la-mesa/
 
 # Fault maps
 
-[https://usgs.maps.arcgis.com/apps/webappviewer/index.html?id=5a6038b3a1684561a9b0aadf88412fcf](national map)
+[national map](https://usgs.maps.arcgis.com/apps/webappviewer/index.html?id=5a6038b3a1684561a9b0aadf88412fcf)
 
-[https://www.sandiego.gov/development-services/zoning-maps/seismic-safety-study](city map)
+[city map](https://www.sandiego.gov/development-services/zoning-maps/seismic-safety-study)
 
 
 
